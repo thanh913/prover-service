@@ -1,0 +1,8 @@
+[project]
+name = "modal-prover-service"
+version = "0.1.0"
+description = "Standalone Modal autoscaling prover service (vLLM + OpenAI-compatible API)"
+requires-python = ">=3.11"
+dependencies = [
+    "modal>=0.73.0",
+]
